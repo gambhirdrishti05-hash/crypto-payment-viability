@@ -6,7 +6,7 @@ The project asks three questions about crypto as a way to pay for everyday thing
 
 ## What is in this repo
 
-- `The_Viability_of_Cryptocurrency_as_a_Day-to-Day_Payment_Method.R`: the full R script
+- `The Viability of Cryptocurrency as a Day-to-Day Payment Method.R`: the full R script
 - The four .png files: selected charts the script produces
 - `README.md`: this file
 
